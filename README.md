@@ -6,6 +6,13 @@ A full-stack web app that helps job seekers spot fake job offers. It analyzes jo
 - **Frontend:** React + Vite
 - **Hosting:** Render (Web Service for the API, Static Site for the frontend)
 
+## Live demo
+
+- **Frontend (app):** https://jobscamdetecting-1.onrender.com/
+- **Backend API (jobs list):** https://jobscamdetector-2.onrender.com/api/jobs/
+
+The backend runs on Render's free plan and sleeps when idle, so the first request can take up to a minute.
+
 ## Features
 
 - Browse and search job listings
